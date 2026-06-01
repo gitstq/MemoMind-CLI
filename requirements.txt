@@ -1,0 +1,7 @@
+# MemoMind-CLI - Zero Dependencies Core
+# This project requires only Python 3.8+ standard library
+# No external dependencies required for core functionality
+
+# Optional dependencies for enhanced features (uncomment if needed)
+# rich>=13.0.0  # For enhanced terminal UI
+# click>=8.0.0  # For alternative CLI framework
